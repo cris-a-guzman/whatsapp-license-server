@@ -1,0 +1,8 @@
+{
+  "DEMO-1234-ABCD-5678": {
+    "cliente": "Cliente Demo",
+    "activa": true,
+    "mac": null,
+    "notas": "Licencia de prueba"
+  }
+}
