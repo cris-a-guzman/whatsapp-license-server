@@ -1,0 +1,38 @@
+{
+  "name": "whatsapp-publisher-bot",
+  "version": "2.0.0",
+  "description": "Bot de publicación automática en WhatsApp con panel web y SQLite",
+  "main": "src/index.js",
+  "bin": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "build": "pkg . --compress GZip"
+  },
+  "pkg": {
+    "targets": [
+      "node18-win-x64",
+      "node18-linux-x64",
+      "node18-macos-x64"
+    ],
+    "assets": [
+      "src/web/**/*",
+      "node_modules/sql.js/dist/sql-wasm.wasm"
+    ],
+    "outputPath": "dist"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "qrcode-terminal": "^0.12.0",
+    "sql.js": "^1.11.0",
+    "whatsapp-web.js": "^1.26.0"
+  },
+  "devDependencies": {
+    "pkg": "^5.8.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
